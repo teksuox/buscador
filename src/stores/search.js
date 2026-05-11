@@ -1,34 +1,10 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
+import ipfsPages from '../data/ipfs-pages.json'
 
 export const useSearchStore = defineStore('search', () => {
-  // Datos simulados iniciales (en producción esto vendría de IndexedDB o backend)
-  const pages = ref([
-    {
-      id: 1,
-      title: 'IPFS Documentation',
-      url: 'ipfs://QmZ4tDuvesekSs4qM5ZBKpXiZGun7S2CYtEZRB3DYXkjGx',
-      description: 'Documentación oficial de IPFS - Sistema de archivos interplanetario',
-      tags: ['documentación', 'ipfs', 'tutorial'],
-      addedAt: new Date().toISOString()
-    },
-    {
-      id: 2,
-      title: 'Decentralized Web',
-      url: 'ipfs://QmYwAPJzv5CZsnA625s3Xf2nemtYgPpHdWEz79ojWnPbdG',
-      description: 'Recursos sobre la web descentralizada y tecnologías P2P',
-      tags: ['web3', 'descentralizado', 'p2p'],
-      addedAt: new Date().toISOString()
-    },
-    {
-      id: 3,
-      title: 'Blockchain Resources',
-      url: 'ipfs://QmT5NvUtoM5nWFfrQdVrFtvGfKFmG7AHE8P34isapyhCxX',
-      description: 'Colección de recursos sobre blockchain y criptomonedas',
-      tags: ['blockchain', 'crypto', 'recursos'],
-      addedAt: new Date().toISOString()
-    }
-  ])
+  // Cargar datos desde el archivo JSON con 120+ páginas IPFS
+  const pages = ref(ipfsPages)
 
   const searchQuery = ref('')
   const searchResults = ref([])
