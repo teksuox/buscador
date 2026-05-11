@@ -1,0 +1,121 @@
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+target/
+
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/
+
+# Go
+*.exe
+*.test
+*.prof
+go.mod
+go.sum
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+target/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Bower
+bower_components/
+
+# Rails
+*.rbc
+capybara-*.html
+.rspec
+public/system/
+spec/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Coverage
+coverage/
+*.gcov
+*.lcov
+*.cover
+*.profdata
+
+# Testing
+.rubocop.yml
+*.jUnit.xml
+*.nyc_output
+.nyc_output/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Compressed
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+```
